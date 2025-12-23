@@ -1,0 +1,347 @@
+
+.dashboard-title {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 30px;
+    color: #1C3557;
+}
+
+/* Grid */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+/* Card */
+.dashboard-card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.dashboard-card h2 {
+    margin-bottom: 20px;
+    font-size: 20px;
+    color: #1C3557;
+    border-bottom: 2px solid #e5e7eb;
+    padding-bottom: 10px;
+}
+
+/* Upcoming Classes */
+.class-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 0;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.class-item:last-child {
+    border-bottom: none;
+}
+
+.class-item p {
+    margin: 4px 0 0;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.time-badge {
+    background: #1C3557;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+
+/* ===== GLOBAL ===== */
+body{
+    margin:0;
+    background:#f3f4f6;
+    font-family:'Segoe UI', sans-serif;
+}
+
+/* ===== ALIGN WITH SIDEBAR ===== */
+.main-content{
+    margin-left:245px;   /* SAME AS SIDEBAR WIDTH */
+    padding:40px;
+    min-height:100vh;
+}
+
+/* ===== Notice PAGE TITLE ===== */
+.T_Notice-title{
+    font-size:28px;
+    font-weight:600;
+    margin-bottom:25px;
+    color:#111827;
+}
+
+/* ===== CARD ===== */
+.T_Notice-card{
+    background:#ffffff;
+    padding:25px;
+    border-radius:12px;
+    margin-bottom:30px;
+    box-shadow:0 8px 18px rgba(0,0,0,0.08);
+}
+
+.T_Notice-card h2{
+    margin-bottom:20px;
+    font-size:20px;
+    color:#1f2937;
+}
+
+/* ===== SEND NOTICE FORM ===== */
+.T_Notice-form{
+    display:grid;
+    grid-template-columns:1fr 2fr;
+    gap:20px;
+}
+
+.T_Notice-group label{
+    display:block;
+    margin-bottom:6px;
+    font-weight:500;
+}
+
+.T_Notice-group select{
+    width:100%;
+    padding:10px;
+    border-radius:6px;
+    border:1px solid #d1d5db;
+}
+
+.T_Notice-group textarea{
+    width:100%;
+    height:120px;
+    padding:12px;
+    border-radius:8px;
+    border:1px solid #d1d5db;
+    resize:none;
+}
+
+.T_Notice-full{
+    grid-column:span 2;
+}
+
+.T_Notice-sendBtn{
+    margin-top:15px;
+    width:100%;
+    padding:12px;
+    background:#1f5fa3;
+    border:none;
+    color:#fff;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:15px;
+}
+
+.T_Notice-sendBtn:hover{
+    background:#1c4f8c;
+}
+
+/* ===== NOTICE LIST ===== */
+.T_Notice-item{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    padding:16px 0;
+    border-bottom:1px solid #e5e7eb;
+}
+
+.T_Notice-item:last-child{
+    border-bottom:none;
+}
+
+.T_Notice-icon{
+    background:#1f5fa3;
+    color:#fff;
+    padding:12px;
+    border-radius:10px;
+    font-size:20px;
+}
+
+.T_Notice-content h4{
+    margin:0;
+    font-size:16px;
+}
+
+.T_Notice-content p{
+    margin:4px 0 0;
+    font-size:14px;
+    color:#6b7280;
+}
+
+.T_Notice-time{
+    margin-left:auto;
+    font-size:13px;
+    color:#6b7280;
+}
+
+/* ===== VIEW ALL ===== */
+.T_Notice-viewAll{
+    text-align:center;
+    margin-top:20px;
+}
+
+.T_Notice-viewAll button{
+    padding:10px 30px;
+    background:#1f5fa3;
+    border:none;
+    color:#fff;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+
+
+
+body{
+    margin:0;
+    font-family:'Segoe UI', sans-serif;
+    background:#f3f4f6;
+}
+
+.main-content{
+    margin-left:245px; /* align with sidebar */
+    padding:40px;
+}
+
+/* PAGE TITLE */
+.T_Study-title{
+    font-size:28px;
+    font-weight:600;
+    margin-bottom:25px;
+    color:#111827;
+}
+
+/* CARD */
+.T_Study-card{
+    background:#fff;
+    padding:25px;
+    border-radius:12px;
+    margin-bottom:30px;
+    box-shadow:0 8px 18px rgba(0,0,0,0.08);
+}
+
+.T_Study-card h2{
+    font-size:20px;
+    margin-bottom:20px;
+}
+
+/* FORM */
+.T_Study-form{
+    display:grid;
+    gap:20px;
+}
+
+.T_Study-group label{
+    display:block;
+    margin-bottom:6px;
+    font-weight:500;
+}
+
+.T_Study-group select,
+.T_Study-group input{
+    width:100%;
+    padding:10px;
+    border-radius:6px;
+    border:1px solid #d1d5db;
+}
+
+/* Upload buttons */
+.T_Study-upload{
+    display:flex;
+    gap:15px;
+}
+
+.T_Study-uploadBtn{
+    flex:1;
+    border:2px dashed #9ca3af;
+    padding:30px;
+    text-align:center;
+    border-radius:10px;
+    cursor:pointer;
+    position:relative;
+}
+
+.T_Study-uploadBtn i{
+    font-size:28px;
+    color:#1f5fa3;
+    margin-bottom:10px;
+    display:block;
+}
+
+.T_Study-uploadBtn input[type=file]{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    opacity:0;
+    cursor:pointer;
+}
+
+.T_Study-uploadBtnMain{
+    width:100%;
+    padding:12px;
+    background:#1f5fa3;
+    color:#fff;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.T_Study-uploadBtnMain:hover{
+     background:#051df0;
+     color:yellow;
+     box-shadow: #1C3557;
+     font-size: 18px;
+}
+
+/* PREVIOUSLY UPLOADED */
+.T_Study-item{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    padding:16px 0;
+    border-bottom:1px solid #e5e7eb;
+}
+
+.T_Study-icon{
+    font-size:28px;
+    color:#1f5fa3;
+}
+
+.T_Study-info h4{
+    margin:0;
+    font-size:16px;
+}
+
+.T_Study-info p{
+    margin:4px 0 0;
+    font-size:14px;
+    color:#6b7280;
+}
+
+.T_Study-actions button{
+    margin-left:10px;
+    padding:6px 12px;
+    border-radius:6px;
+    border:none;
+    cursor:pointer;
+    font-size:14px;
+}
+
+.T_Study-edit{
+    background:#1f5fa3;
+    color:#fff;
+}
+
+.T_Study-delete{
+    background:#ef4444;
+    color:#fff;
+}
